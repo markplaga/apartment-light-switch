@@ -1,0 +1,17 @@
+/Users/runner/work/apartment-light-switch/apartment-light-switch/App/HomeModel.swift:127:32: warning: 'traits' is deprecated: This API is experimental and is subject to change.
+            let switchable = d.traits.contains(Matter.OnOffTrait.self)
+                               ^
+/Users/runner/work/apartment-light-switch/apartment-light-switch/App/HomeModel.swift:133:31: warning: 'traits' is deprecated: This API is experimental and is subject to change.
+            traitSubs[id] = d.traits.subscribe(Matter.OnOffTrait.self)
+                              ^
+
+SwiftDriverJobDiscovery normal arm64 Compiling ApartmentApp.swift, HomeModel.swift, Layout.swift, GeneratedAssetSymbols.swift (in target 'Apartment' from project 'Apartment')
+--
+2026-12-06 20:35:09.431 appintentsmetadataprocessor[5031:18415] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+AppIntentsSSUTraining (in target 'Apartment' from project 'Apartment')
+    cd /Users/runner/work/apartment-light-switch/apartment-light-switch
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/Library/Developer/Xcode/DerivedData/Apartment-evrppmkztnfhsfftvvhweekmydrx/Build/Products/Release-iphoneos/Apartment.app/Info.plist --temp-dir-path /Users/runner/Library/Developer/Xcode/DerivedData/Apartment-evrppmkztnfhsfftvvhweekmydrx/Build/Intermediates.noindex/Apartment.build/Release-iphoneos/Apartment.build/ssu --bundle-id com.markplaga.apartmentswitch --product-path /Users/runner/Library/Developer/Xcode/DerivedData/Apartment-evrppmkztnfhsfftvvhweekmydrx/Build/Products/Release-iphoneos/Apartment.app --extracted-metadata-path /Users/runner/Library/Developer/Xcode/DerivedData/Apartment-evrppmkztnfhsfftvvhweekmydrx/Build/Products/Release-iphoneos/Apartment.app/Metadata.appintents --metadata-file-list /Users/runner/Library/Developer/Xcode/DerivedData/Apartment-evrppmkztnfhsfftvvhweekmydrx/Build/Intermediates.noindex/Apartment.build/Release-iphoneos/Apartment.build/Apartment.DependencyMetadataFileList --source-file /Users/runner/Library/Developer/Xcode/DerivedData/Apartment-evrppmkztnfhsfftvvhweekmydrx/Build/Products/Release-iphoneos/Apartment.app/Info.plist --archive-ssu-assets
+--
+** BUILD SUCCEEDED **
+
